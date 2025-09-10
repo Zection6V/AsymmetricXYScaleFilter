@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>disable</ImplicitUsings>
+		<Nullable>disable</Nullable>
+		<LangVersion>latest</LangVersion>
+	</PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="log4net" Version="3.2.0" />
+		<PackageReference Include="OpenTabletDriver" Version="0.6.5.1" />
+		<PackageReference Include="OpenTabletDriver.Configurations" Version="0.6.5.1" />
+		<PackageReference Include="OpenTabletDriver.Native" Version="0.6.5.1" />
+		<PackageReference Include="OpenTabletDriver.Plugin" Version="0.6.5.1" />
+	</ItemGroup>
+</Project>
