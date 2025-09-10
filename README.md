@@ -20,7 +20,7 @@ This makes it possible to speed up or slow down the cursor only in one direction
 
 ### Installation
 1. Build this project as a `.dll` (Class Library).
-2. Copy the resulting DLL to the OpenTabletDriver **Plugins** folder:
+2. Copy the resulting DLL to the OpenTabletDriver **Plugins** folder(%localappdata%\OpenTabletDriver\Plugins):
    - You can open it via OTD GUI: `Settings → Open plugin directory…`.
 3. Restart OpenTabletDriver.
 4. Enable **Asymmetric XY Scale** in the plugin list.
@@ -64,7 +64,7 @@ This makes it possible to speed up or slow down the cursor only in one direction
 
 ### 導入方法
 1. このプロジェクトをビルドして `.dll` を作成します（クラスライブラリ）。
-2. 出来上がった DLL を OpenTabletDriver の **Plugins** フォルダにコピーします。  
+2. 出来上がった DLL を OpenTabletDriver の **Plugins** フォルダ(%localappdata%\OpenTabletDriver\Plugins)にコピーします。  
    - OTD GUIの `Settings → Open plugin directory…` から開けます。
 3. OpenTabletDriver を再起動します。
 4. プラグイン一覧から **Asymmetric XY Scale** を有効にします。
